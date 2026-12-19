@@ -1,0 +1,11 @@
+=== Lean 4.35.0 Check (sh check_lean.sh) ===
+'DiskSection.interval_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskSection.inner_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskSection.phase_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskSection.phase_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskSection.mode_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiskSection.radial_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Verifier (python3 -I -B verify_pc1147.py) ===
+Verified angular and radial polynomial signs
+Verified boxes 152 outside parameter region 62
